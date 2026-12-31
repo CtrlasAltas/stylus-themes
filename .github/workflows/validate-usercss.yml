@@ -1,0 +1,54 @@
+name: Shared UserCSS validation
+on:
+  workflow_call:
+    inputs:
+      stylesheet:
+        required: true
+        type: string
+      scopes:
+        required: true
+        type: string
+      update-url:
+        required: true
+        type: string
+      stable:
+        default: false
+        type: boolean
+      paste-file:
+        default: ''
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out theme
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check out versioned shared validator
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: CtrlasAltas/stylus-themes
+          ref: 52d255f3d467754671728a6f85db1d5ddc389bf7
+          path: .stylus-validation
+          persist-credentials: false
+      - name: Test validator
+        run: python3 .stylus-validation/tools/test_validator.py
+      - name: Validate metadata, scope and CSS structure
+        shell: bash
+        env:
+          CSS_FILE: ${{ inputs.stylesheet }}
+          SCOPES: ${{ inputs.scopes }}
+          UPDATE_URL: ${{ inputs.update-url }}
+          STABLE: ${{ inputs.stable }}
+          PASTE_FILE: ${{ inputs.paste-file }}
+        run: |
+          args=( "$CSS_FILE" --scopes "$SCOPES" --update-url "$UPDATE_URL" )
+          if [[ "$STABLE" == true ]]; then args+=( --stable ); fi
+          if [[ -n "$PASTE_FILE" ]]; then args+=( --paste-file "$PASTE_FILE" ); fi
+          python3 .stylus-validation/tools/validate_usercss.py "${args[@]}"
