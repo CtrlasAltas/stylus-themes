@@ -34,12 +34,12 @@ A configurable X/Twitter theme with 13 appearance presets, independent color and
 
 Install Stylus, then select **one** installation source per theme. The individual project README contains compatibility and setup notes. For automatic updates, install the online UserCSS edition, rather than manually pasting a copy into Stylus. Keep other conflicting themes disabled.
 
-ChatGPT and KICK previews are tested-theme screenshots with identifying information redacted and may show earlier versions. The X preview is an illustrative palette mockup. Consult the release notes for changes. Each published theme is GPL-3.0-only.
-
 ## Other projects
 
 - [Once Human Timers](https://ctrlasaltas.github.io/once-human-timers-releases/) — Android timer app and release information.
 - [Once Human Web Timers](https://ctrlasaltas.github.io/once-human-timers-releases/timers/) — browser companion.
 - [Timey — Bus & Train Timetables patches](https://github.com/CtrlasAltas/Timey-Bus-Train-Timetables) — Morphe patch project.
+
+All themes are licensed under GPL-3.0-only.
 
 Themes are independently maintained and are not affiliated with the services they style. Report bugs in the relevant theme repository; never include private information in screenshots.
