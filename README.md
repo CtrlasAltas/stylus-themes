@@ -24,11 +24,11 @@ A subdued terminal-inspired theme for KICK, from channel pages and live chat to 
 
 ### X — Advanced Customization
 
-[![Twelve available X appearance presets — illustrative mockup](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/assets/theme-palettes.png)](https://github.com/CtrlasAltas/x-advanced-customization)
+[![Thirteen available X appearance presets — illustrative mockup](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/assets/theme-palettes.png)](https://github.com/CtrlasAltas/x-advanced-customization)
 
-A configurable X/Twitter theme with 12 appearance presets, independent color and font controls, wallpaper customization and 18 interface visibility settings.
+A configurable X/Twitter theme with 13 appearance presets, independent color and font controls, optional glass effects, wallpaper, transparency and 25 interface visibility settings.
 
-**Stable v0.1.0** · [View project](https://github.com/CtrlasAltas/x-advanced-customization) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/x-advanced-customization.user.css) · [Releases](https://github.com/CtrlasAltas/x-advanced-customization/releases)
+**Stable v0.1.1** · [Install from UserStyles.world](https://userstyles.world/style/32360/x-advanced-customization) · [View project](https://github.com/CtrlasAltas/x-advanced-customization) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/x-advanced-customization.user.css) · [Releases](https://github.com/CtrlasAltas/x-advanced-customization/releases)
 
 ## Installation & updates
 
