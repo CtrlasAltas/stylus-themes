@@ -28,7 +28,7 @@ A subdued terminal-inspired theme for KICK, from channel pages and live chat to 
 
 A configurable X/Twitter theme with 13 appearance presets, independent color and font controls, optional glass effects, wallpaper, transparency and 25 interface visibility settings.
 
-**Stable v0.1.1** · [Install from UserStyles.world](https://userstyles.world/style/32360/x-advanced-customization) · [View project](https://github.com/CtrlasAltas/x-advanced-customization) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/x-advanced-customization.user.css) · [Releases](https://github.com/CtrlasAltas/x-advanced-customization/releases)
+**Stable v0.1.2** · [Install from UserStyles.world](https://userstyles.world/style/32360/x-advanced-customization) · [View project](https://github.com/CtrlasAltas/x-advanced-customization) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/x-advanced-customization.user.css) · [Releases](https://github.com/CtrlasAltas/x-advanced-customization/releases)
 
 ## Installation & updates
 
