@@ -22,19 +22,19 @@ A subdued terminal-inspired theme for KICK, from channel pages and live chat to 
 
 **Stable** · [View project](https://github.com/CtrlasAltas/kick-black-terminal-green) · [Install from UserStyles.world](https://userstyles.world/style/32334/kick-black-terminal-green) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/kick-black-terminal-green/main/kick-black-terminal-green.user.css) · [Releases](https://github.com/CtrlasAltas/kick-black-terminal-green/releases)
 
-## In development
-
 ### X — Advanced Customization
 
-A configurable X/Twitter userstyle with planned appearance presets and independent color, font, background and interface controls.
+[![Twelve available X appearance presets — illustrative mockup](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/assets/theme-palettes.png)](https://github.com/CtrlasAltas/x-advanced-customization)
 
-**Pre-alpha** · [Follow development](https://github.com/CtrlasAltas/x-advanced-customization). No installable release yet.
+A configurable X/Twitter theme with 12 appearance presets, independent color and font controls, wallpaper customization and 18 interface visibility settings.
+
+**Stable v0.1.0** · [View project](https://github.com/CtrlasAltas/x-advanced-customization) · [Install from GitHub](https://raw.githubusercontent.com/CtrlasAltas/x-advanced-customization/main/x-advanced-customization.user.css) · [Releases](https://github.com/CtrlasAltas/x-advanced-customization/releases)
 
 ## Installation & updates
 
 Install Stylus, then select **one** installation source per theme. The individual project README contains compatibility and setup notes. For automatic updates, install the online UserCSS edition, rather than manually pasting a copy into Stylus. Keep other conflicting themes disabled.
 
-Screenshots are real tested-theme previews from the respective projects, with identifying information redacted. A screenshot may show an earlier tested version; consult the release notes for changes. Each published theme is GPL-3.0-only.
+ChatGPT and KICK previews are tested-theme screenshots with identifying information redacted and may show earlier versions. The X preview is an illustrative palette mockup. Consult the release notes for changes. Each published theme is GPL-3.0-only.
 
 ## Other projects
 
